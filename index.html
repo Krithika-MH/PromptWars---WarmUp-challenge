@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeBridge AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LifeBridge <span>AI</span></h1>
+            <p>Bridging human intent to actionable emergency insights</p>
+        </header>
+
+        <main>
+            <div class="api-section">
+                <input type="password" id="apiKeyInput" placeholder="Enter Gemini API Key (kept local in browser)">
+            </div>
+            
+            <div class="input-section">
+                <textarea id="userInput" placeholder="I have 3 deadlines on Friday, my car broke down, and I feel completely overwhelmed..."></textarea>
+                <div id="errorMessage" class="error-message hidden"></div>
+                <button id="submitBtn">
+                    <span>Analyze Situation</span>
+                    <!-- Small SVG arrow for better design -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="resultSection" class="result-section hidden">
+                <h2>Analysis & Action Plan</h2>
+                <div class="result-content">
+                    <div id="loader" class="loader hidden"></div>
+                    <!-- This div will now host structured data -->
+                    <div id="aiResponse"></div>
+                </div>
+            </div>
+
+            <!-- Emergency Disclaimer Banner -->
+            <div class="disclaimer">
+                <p><strong>Disclaimer:</strong> This is an AI assistant. In emergencies, contact official services immediately.</p>
+                <div class="contact-numbers">
+                    <span>🚨 National Emergency: <strong>112</strong></span>
+                    <span>🚑 Ambulance: <strong>102</strong></span>
+                    <span>👮 Police: <strong>100</strong></span>
+                    <span>📞 Kiran (Mental Health): <strong>1800-599-0019</strong></span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
